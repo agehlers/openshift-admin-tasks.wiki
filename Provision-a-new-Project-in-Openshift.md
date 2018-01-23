@@ -1,9 +1,33 @@
+
+1) Check if project is already created.
+
+2) If a single env is added get the description, etc with 
+```
+oc describe project <project>
+```
+Look for
+```
+Labels:		category=pathfinder
+		environment=prod
+		product=<product>
+		team=<team>
+Annotations:	openshift.io/description=<project description> (<env>)
+		openshift.io/display-name=<project display name> (<env>)
+```
+
+3) Update project description, etc for an existing project:
+```
+oc edit project <project>
+```
+
+4) Add the project
+
 Checkout openshift-tools project from github
 
 cd into the provisioning/environment folder of the repo
-
+```
 run ./create_env -e tools -e dev -e test -e prod
-
+```
 provide the following input:
 
 Enter the name of the team: 
