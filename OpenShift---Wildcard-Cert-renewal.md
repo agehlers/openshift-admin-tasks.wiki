@@ -12,11 +12,11 @@ openssl req -new -newkey rsa:2048 -nodes -out pathfinder_gov_bc_ca.csr -keyout p
 ```
 3.) Send CSR to CITZ Identity Management Solutions, Keep key file in a save place.
 
-3.) CITZ Identity Management Solutions will send SSL Cert
+4.) CITZ Identity Management Solutions will send SSL Cert
 
-4.) Send wildcard cert (pathfinder.gov.bc.ca) and key file to ESIT
+5.) Send wildcard cert (pathfinder.gov.bc.ca) and key file to ESIT
 
-5.) Update cert:
+6.) Update cert:
 
 master-config.yaml 
 ```
