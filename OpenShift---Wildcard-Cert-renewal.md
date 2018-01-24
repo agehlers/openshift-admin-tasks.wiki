@@ -6,13 +6,15 @@ PROCESS:
 
 1.) Request new cert via iStore order
 
-2.) Generate key and csr via openssl with (ESIT will run the cmd below to generate key and csr)
+2.) Generate key and csr via openssl with 
 ```
 openssl req -new -newkey rsa:2048 -nodes -out pathfinder_gov_bc_ca.csr -keyout pathfinder_gov_bc_ca.key -subj "/C=CA/ST=British Columbia/L=Victoria/O=Government of the Province of British Columbia/OU=Office of the Chief Information Officer/CN=*.pathfinder.gov.bc.ca"
 ```
+3.) Send CSR to CITZ Identity Management Solutions, Keep key file in a save place.
+
 3.) CITZ Identity Management Solutions will send SSL Cert
 
-4.) Send wildcard cert (pathfinder.gov.bc.ca) to ESIT
+4.) Send wildcard cert (pathfinder.gov.bc.ca) and key file to ESIT
 
 5.) Update cert:
 
