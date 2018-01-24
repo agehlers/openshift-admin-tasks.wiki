@@ -6,7 +6,7 @@ PROCESS:
 
 1.) Request new cert via iStore order
 
-2.) Generate key and csr via openssl with 
+2.) Generate key and csr via openssl with (ESIT will run the cmd below to generate key and csr)
 ```
 openssl req -new -newkey rsa:2048 -nodes -out pathfinder_gov_bc_ca.csr -keyout pathfinder_gov_bc_ca.key -subj "/C=CA/ST=British Columbia/L=Victoria/O=Government of the Province of British Columbia/OU=Office of the Chief Information Officer/CN=*.pathfinder.gov.bc.ca"
 ```
